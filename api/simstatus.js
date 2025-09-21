@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const PROXY_BASE = "https://SEU-PROJ.vercel.app/api/simstatus"; // <-- troque pela tua URL Vercel
+const PROXY_BASE = "https://tatelecom-proxy.vercel.app/api/simstatus"; // <-- troque pela tua URL Vercel
 
 export default function App() {
   const [serial, setSerial] = useState("");
